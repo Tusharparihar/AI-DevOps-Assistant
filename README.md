@@ -338,12 +338,6 @@ This project is good for showing because it demonstrates:
 
 In simple words, this project shows how AI can act like a junior DevOps helper that reads system output and explains what to do next.
 
-## Important Note Before Sharing
-
-Before showing this project publicly, make sure you do not commit any real API keys, `.env` files, or local virtual-environment files.
-
-The current project is now safer to push because Azure credentials are expected from environment variables and `.gitignore` excludes common local files.
-
 ## Author Summary
 
 AI DevOps Assistant is a simple but practical learning project that uses AI to inspect Docker containers and Kubernetes pods, detect issues, and suggest fixes. It is a strong beginner project for demonstrating how LLMs can be connected with real DevOps tools.
